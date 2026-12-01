@@ -1,0 +1,1628 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fbfcfc">
+<title>Contabilidade Galhardo | Inteligência para sua empresa</title>
+<meta name="description" content="Contabilidade Galhardo. Gestão contábil, fiscal e empresarial para empresas que precisam de clareza e controle.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --orange: #ed6823;
+    --white: #fbfcfc;
+    --blue: #415d7c;
+    --dark: #182c40;
+    --muted: #758493;
+    --line: rgba(65,93,124,.18);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--white);
+    color: var(--dark);
+    font-family: 'Manrope', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+::selection {
+    background: var(--orange);
+    color: white;
+}
+
+/* NAVEGAÇÃO */
+
+.navigation {
+    height: 88px;
+    padding: 0 6.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--line);
+    position: relative;
+    z-index: 20;
+    background: var(--white);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.brand-symbol {
+    width: 37px;
+    height: 37px;
+    background: var(--orange);
+    display: grid;
+    place-items: center;
+    color: white;
+    font-family: 'Space Grotesk';
+    font-weight: 700;
+    font-size: 23px;
+    transform: rotate(-7deg);
+}
+
+.brand-name {
+    font-family: 'Space Grotesk';
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.brand-name span {
+    color: var(--blue);
+    font-weight: 400;
+}
+
+.nav-links {
+    display: flex;
+    gap: 37px;
+    align-items: center;
+}
+
+.nav-links a {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--blue);
+    transition: color .2s;
+}
+
+.nav-links a:hover {
+    color: var(--orange);
+}
+
+.nav-contact {
+    padding: 14px 21px;
+    background: var(--blue);
+    color: white !important;
+    transition: background .25s;
+}
+
+.nav-contact:hover {
+    background: var(--orange);
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: none;
+    color: var(--blue);
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 690px;
+    padding: 85px 6.5% 75px;
+    display: grid;
+    grid-template-columns: 1.08fr .92fr;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "G";
+    position: absolute;
+    font-family: 'Space Grotesk';
+    font-weight: 700;
+    font-size: 650px;
+    color: rgba(65,93,124,.035);
+    right: -65px;
+    top: -165px;
+    line-height: 1;
+    pointer-events: none;
+}
+
+.hero-copy {
+    position: relative;
+    z-index: 2;
+    max-width: 680px;
+}
+
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--blue);
+    margin-bottom: 36px;
+}
+
+.eyebrow::before {
+    content: "";
+    width: 30px;
+    height: 3px;
+    background: var(--orange);
+}
+
+.hero h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(58px, 7.2vw, 103px);
+    line-height: .99;
+    letter-spacing: -7px;
+    font-weight: 600;
+    color: var(--blue);
+}
+
+.hero h1 .orange {
+    color: var(--orange);
+}
+
+.hero h1 .outline {
+    color: transparent;
+    -webkit-text-stroke: 1.5px var(--blue);
+}
+
+.hero-description {
+    margin-top: 37px;
+    max-width: 440px;
+    font-size: 15px;
+    line-height: 1.9;
+    color: #697887;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.primary-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    padding: 18px 23px;
+    background: var(--orange);
+    color: white;
+    font-size: 12px;
+    font-weight: 800;
+    transition: .25s;
+}
+
+.primary-button span {
+    font-size: 19px;
+    transition: transform .25s;
+}
+
+.primary-button:hover {
+    background: var(--blue);
+}
+
+.primary-button:hover span {
+    transform: translateX(5px);
+}
+
+.text-link {
+    font-size: 11px;
+    color: var(--blue);
+    font-weight: 800;
+    border-bottom: 1px solid var(--orange);
+    padding-bottom: 5px;
+}
+
+/* ILUSTRAÇÃO DO HERO */
+
+.hero-visual {
+    position: relative;
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.visual-board {
+    width: min(100%, 440px);
+    min-height: 410px;
+    background: var(--blue);
+    color: white;
+    padding: 33px;
+    position: relative;
+    box-shadow: 22px 24px 0 rgba(237,104,35,.13);
+    transform: rotate(2deg);
+    transition: transform .5s;
+}
+
+.visual-board:hover {
+    transform: rotate(0deg) translateY(-5px);
+}
+
+.board-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'DM Mono';
+    font-size: 9px;
+    letter-spacing: 1px;
+    opacity: .75;
+}
+
+.board-status {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.board-status::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    background: #ed9c6f;
+    border-radius: 50%;
+}
+
+.board-main {
+    margin-top: 58px;
+}
+
+.board-label {
+    font-family: 'DM Mono';
+    color: #bdcbd8;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.board-title {
+    font-family: 'Space Grotesk';
+    font-size: 37px;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin-top: 13px;
+    max-width: 310px;
+}
+
+.board-title strong {
+    color: #f28b51;
+    font-weight: 500;
+}
+
+.graph-area {
+    height: 125px;
+    margin-top: 35px;
+    position: relative;
+    border-bottom: 1px solid rgba(255,255,255,.25);
+    background: repeating-linear-gradient(
+        to bottom,
+        transparent 0,
+        transparent 30px,
+        rgba(255,255,255,.08) 31px
+    );
+}
+
+.graph-area svg {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+.graph-area path {
+    fill: none;
+    stroke: #f28b51;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.graph-area circle {
+    fill: white;
+}
+
+.board-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-top: 22px;
+}
+
+.board-bottom strong {
+    display: block;
+    font-family: 'Space Grotesk';
+    font-size: 24px;
+}
+
+.board-bottom span {
+    font-family: 'DM Mono';
+    font-size: 9px;
+    color: #c0cdd8;
+}
+
+.board-index {
+    font-family: 'DM Mono';
+    font-size: 10px;
+    color: #f28b51 !important;
+}
+
+.floating-stamp {
+    position: absolute;
+    right: -18px;
+    top: 25px;
+    width: 105px;
+    height: 105px;
+    background: var(--orange);
+    border-radius: 50%;
+    color: white;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    font-family: 'Space Grotesk';
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.3;
+    transform: rotate(11deg);
+    z-index: 3;
+}
+
+/* FAIXA INSTITUCIONAL */
+
+.identity-strip {
+    background: var(--orange);
+    color: white;
+    padding: 27px 6.5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.identity-strip p {
+    font-family: 'Space Grotesk';
+    font-size: clamp(17px, 2.3vw, 27px);
+    letter-spacing: -.8px;
+    font-weight: 600;
+}
+
+.identity-strip span {
+    font-family: 'DM Mono';
+    font-size: 10px;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+/* INTRODUÇÃO */
+
+.introduction {
+    padding: 145px 10%;
+    display: grid;
+    grid-template-columns: .65fr 1.35fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.section-number {
+    font-family: 'DM Mono';
+    font-size: 11px;
+    color: var(--orange);
+    letter-spacing: 2px;
+}
+
+.intro-content h2 {
+    font-family: 'Space Grotesk';
+    color: var(--blue);
+    font-size: clamp(37px, 5.2vw, 67px);
+    letter-spacing: -4px;
+    line-height: 1.08;
+    font-weight: 500;
+    max-width: 800px;
+}
+
+.intro-content h2 span {
+    color: var(--orange);
+}
+
+.intro-content p {
+    margin-top: 30px;
+    max-width: 570px;
+    font-size: 14px;
+    line-height: 2;
+    color: #74818e;
+}
+
+/* SERVIÇOS */
+
+.services {
+    background: #f0f3f5;
+    padding: 110px 10% 125px;
+    position: relative;
+}
+
+.services-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 65px;
+}
+
+.services-heading h2 {
+    font-family: 'Space Grotesk';
+    font-size: clamp(43px, 6vw, 74px);
+    letter-spacing: -5px;
+    color: var(--blue);
+    line-height: 1;
+    margin-top: 22px;
+}
+
+.services-heading p {
+    max-width: 260px;
+    font-size: 12px;
+    line-height: 1.8;
+    color: #788592;
+    padding-bottom: 5px;
+}
+
+.service-list {
+    border-top: 1px solid rgba(65,93,124,.25);
+}
+
+.service-row {
+    display: grid;
+    grid-template-columns: 75px 1fr 60px;
+    align-items: center;
+    gap: 20px;
+    min-height: 100px;
+    border-bottom: 1px solid rgba(65,93,124,.25);
+    transition: padding .3s, background .3s;
+    cursor: default;
+}
+
+.service-row:hover {
+    padding: 0 20px;
+    background: white;
+}
+
+.service-number {
+    font-family: 'DM Mono';
+    font-size: 11px;
+    color: var(--orange);
+}
+
+.service-name {
+    font-family: 'Space Grotesk';
+    font-size: clamp(21px, 3vw, 34px);
+    font-weight: 500;
+    letter-spacing: -1.5px;
+    color: var(--blue);
+}
+
+.service-arrow {
+    font-size: 25px;
+    color: var(--orange);
+    text-align: right;
+    transition: transform .3s;
+}
+
+.service-row:hover .service-arrow {
+    transform: translateX(7px);
+}
+
+/* DIFERENCIAL */
+
+.approach {
+    padding: 145px 10%;
+    background: var(--blue);
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.approach::after {
+    content: "G";
+    font-family: 'Space Grotesk';
+    font-weight: 700;
+    font-size: 550px;
+    position: absolute;
+    right: -30px;
+    bottom: -200px;
+    line-height: 1;
+    color: rgba(255,255,255,.035);
+}
+
+.approach-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    position: relative;
+    z-index: 1;
+}
+
+.approach-label {
+    font-family: 'DM Mono';
+    font-size: 10px;
+    color: #f29a68;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.approach h2 {
+    font-family: 'Space Grotesk';
+    font-size: clamp(42px, 5.4vw, 69px);
+    line-height: 1.05;
+    letter-spacing: -4px;
+    margin-top: 30px;
+    font-weight: 500;
+}
+
+.approach h2 span {
+    color: #f28b51;
+}
+
+.approach-description {
+    font-size: 14px;
+    color: #d1dbe3;
+    line-height: 2;
+    margin-top: 28px;
+    max-width: 400px;
+}
+
+.approach-items {
+    padding-top: 35px;
+}
+
+.approach-item {
+    display: grid;
+    grid-template-columns: 45px 1fr;
+    gap: 18px;
+    padding: 27px 0;
+    border-bottom: 1px solid rgba(255,255,255,.19);
+}
+
+.approach-item:first-child {
+    border-top: 1px solid rgba(255,255,255,.19);
+}
+
+.approach-item .item-index {
+    font-family: 'DM Mono';
+    color: #f28b51;
+    font-size: 11px;
+    padding-top: 4px;
+}
+
+.approach-item h3 {
+    font-family: 'Space Grotesk';
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.approach-item p {
+    font-size: 12px;
+    color: #c0ccd6;
+    line-height: 1.8;
+    max-width: 360px;
+}
+
+/* BLOCO EMPRESARIAL */
+
+.business-section {
+    padding: 140px 10%;
+}
+
+.business-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 30px;
+}
+
+.business-header h2 {
+    font-family: 'Space Grotesk';
+    font-size: clamp(43px, 6vw, 75px);
+    letter-spacing: -5px;
+    color: var(--blue);
+    line-height: 1;
+    max-width: 680px;
+}
+
+.business-header h2 span {
+    color: var(--orange);
+}
+
+.business-header p {
+    max-width: 270px;
+    color: #788592;
+    font-size: 12px;
+    line-height: 1.9;
+    margin-top: 10px;
+}
+
+.business-visual {
+    margin-top: 75px;
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    min-height: 370px;
+}
+
+.business-visual-main {
+    background: var(--orange);
+    color: white;
+    padding: 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.business-visual-main::after {
+    content: "01";
+    position: absolute;
+    font-family: 'Space Grotesk';
+    font-size: 270px;
+    font-weight: 700;
+    right: -15px;
+    bottom: -75px;
+    color: rgba(255,255,255,.12);
+}
+
+.business-visual-main small {
+    font-family: 'DM Mono';
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.business-visual-main h3 {
+    font-family: 'Space Grotesk';
+    font-size: clamp(32px, 4vw, 52px);
+    line-height: 1.05;
+    letter-spacing: -2px;
+    max-width: 470px;
+    position: relative;
+    z-index: 1;
+}
+
+.business-visual-side {
+    background: #e9eef1;
+    padding: 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.side-symbol {
+    font-family: 'Space Grotesk';
+    font-size: 65px;
+    color: var(--blue);
+    line-height: 1;
+}
+
+.business-visual-side h3 {
+    font-family: 'Space Grotesk';
+    font-size: 27px;
+    color: var(--blue);
+    letter-spacing: -1px;
+}
+
+.business-visual-side p {
+    font-size: 12px;
+    color: #778491;
+    line-height: 1.9;
+    margin-top: 12px;
+}
+
+/* CONTATO */
+
+.contact {
+    background: #f0f3f5;
+    padding: 110px 10%;
+    display: grid;
+    grid-template-columns: 1fr .9fr;
+    gap: 90px;
+    align-items: center;
+}
+
+.contact h2 {
+    font-family: 'Space Grotesk';
+    font-size: clamp(47px, 6vw, 76px);
+    color: var(--blue);
+    line-height: .99;
+    letter-spacing: -5px;
+    margin-top: 25px;
+}
+
+.contact h2 span {
+    color: var(--orange);
+}
+
+.contact-description {
+    color: #768492;
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 390px;
+    margin-top: 28px;
+}
+
+.contact-form {
+    background: var(--white);
+    padding: 38px;
+}
+
+.contact-form h3 {
+    font-family: 'Space Grotesk';
+    font-size: 24px;
+    color: var(--blue);
+    margin-bottom: 27px;
+}
+
+.field {
+    margin-bottom: 20px;
+}
+
+.field label {
+    display: block;
+    font-family: 'DM Mono';
+    font-size: 9px;
+    color: var(--blue);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 9px;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    border: 0;
+    border-bottom: 1px solid #cbd3da;
+    padding: 12px 0;
+    outline: none;
+    font-family: 'Manrope';
+    font-size: 12px;
+    background: transparent;
+    color: var(--dark);
+    border-radius: 0;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    border-color: var(--orange);
+}
+
+.field textarea {
+    resize: vertical;
+    min-height: 65px;
+}
+
+.submit-button {
+    width: 100%;
+    border: 0;
+    background: var(--blue);
+    color: white;
+    padding: 18px;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: .25s;
+}
+
+.submit-button:hover {
+    background: var(--orange);
+}
+
+.form-note {
+    font-size: 10px;
+    color: #89949e;
+    margin-top: 14px;
+    line-height: 1.6;
+}
+
+/* RODAPÉ */
+
+.footer {
+    background: #182c40;
+    color: white;
+    padding: 55px 6.5% 25px;
+}
+
+.footer-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 50px;
+}
+
+.footer .brand-name {
+    color: white;
+}
+
+.footer .brand-name span {
+    color: #b4c3d0;
+}
+
+.footer-message {
+    font-family: 'Space Grotesk';
+    font-size: 23px;
+    letter-spacing: -.8px;
+    max-width: 330px;
+    text-align: right;
+}
+
+.footer-message span {
+    color: #f28b51;
+}
+
+.footer-bottom {
+    padding-top: 22px;
+    border-top: 1px solid rgba(255,255,255,.15);
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    font-family: 'DM Mono';
+    font-size: 9px;
+    color: #a9b8c5;
+    letter-spacing: .5px;
+}
+
+/* ENTRADAS */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 900px) {
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 75px;
+    }
+
+    .hero-visual {
+        margin-top: 50px;
+    }
+
+    .hero-copy {
+        max-width: 750px;
+    }
+
+    .introduction {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 100px 7%;
+    }
+
+    .services,
+    .approach,
+    .business-section,
+    .contact {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+    .approach-grid {
+        gap: 45px;
+    }
+
+    .contact {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 650px) {
+    .navigation {
+        height: 72px;
+        padding: 0 6%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background: var(--white);
+        padding: 25px 7%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 22px;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .nav-contact {
+        text-align: center;
+    }
+
+    .hero {
+        padding: 70px 7% 65px;
+        min-height: auto;
+    }
+
+    .hero::before {
+        font-size: 350px;
+        right: -100px;
+    }
+
+    .hero h1 {
+        font-size: clamp(52px, 12vw, 75px);
+        letter-spacing: -4px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+        margin-top: 25px;
+    }
+
+    .hero-actions {
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    .hero-visual {
+        min-height: 380px;
+        margin-top: 35px;
+    }
+
+    .visual-board {
+        min-height: 350px;
+        padding: 25px;
+    }
+
+    .board-main {
+        margin-top: 45px;
+    }
+
+    .board-title {
+        font-size: 31px;
+    }
+
+    .floating-stamp {
+        right: -8px;
+        width: 83px;
+        height: 83px;
+        font-size: 10px;
+    }
+
+    .identity-strip {
+        padding: 25px 7%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .identity-strip span {
+        font-size: 9px;
+    }
+
+    .introduction {
+        padding: 90px 7%;
+    }
+
+    .intro-content h2 {
+        font-size: 44px;
+        letter-spacing: -2.5px;
+    }
+
+    .services {
+        padding: 85px 7%;
+    }
+
+    .services-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-bottom: 40px;
+    }
+
+    .services-heading h2 {
+        font-size: 55px;
+        letter-spacing: -3px;
+    }
+
+    .service-row {
+        grid-template-columns: 35px 1fr 25px;
+        min-height: 85px;
+        gap: 10px;
+    }
+
+    .service-name {
+        font-size: 22px;
+    }
+
+    .approach {
+        padding: 90px 7%;
+    }
+
+    .approach-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .approach h2 {
+        font-size: 51px;
+        letter-spacing: -3px;
+    }
+
+    .business-section {
+        padding: 90px 7%;
+    }
+
+    .business-header {
+        flex-direction: column;
+    }
+
+    .business-header h2 {
+        font-size: 54px;
+        letter-spacing: -3px;
+    }
+
+    .business-visual {
+        grid-template-columns: 1fr;
+        margin-top: 45px;
+    }
+
+    .business-visual-main,
+    .business-visual-side {
+        min-height: 280px;
+        padding: 30px;
+    }
+
+    .contact {
+        padding: 90px 7%;
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .contact h2 {
+        font-size: 58px;
+        letter-spacing: -3px;
+    }
+
+    .contact-form {
+        padding: 27px;
+    }
+
+    .footer {
+        padding: 45px 7% 22px;
+    }
+
+    .footer-main {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-message {
+        text-align: left;
+        font-size: 21px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        line-height: 1.7;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="navigation">
+    <a href="#inicio" class="brand">
+        <div class="brand-symbol">G.</div>
+        <div class="brand-name">GALHARDO<span> CONTABILIDADE</span></div>
+    </a>
+
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+    <nav class="nav-links">
+        <a href="#sobre">A GALHARDO</a>
+        <a href="#servicos">SERVIÇOS</a>
+        <a href="#diferencial">ATUAÇÃO</a>
+        <a href="#empresas">EMPRESAS</a>
+        <a href="#contato" class="nav-contact">CONTATO ↗</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+
+    <div class="hero-copy reveal">
+        <div class="eyebrow">CONTABILIDADE E GESTÃO EMPRESARIAL</div>
+
+        <h1>
+            Empresas<br>
+            precisam de<br>
+            <span class="orange">direção.</span><br>
+            <span class="outline">Não apenas</span><br>
+            números.
+        </h1>
+
+        <p class="hero-description">
+            A Contabilidade Galhardo atua na organização contábil,
+            fiscal e empresarial para transformar obrigações em
+            informações úteis à gestão do seu negócio.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#contato" class="primary-button">
+                Conheça nosso trabalho <span>↗</span>
+            </a>
+            <a href="#servicos" class="text-link">EXPLORAR SERVIÇOS</a>
+        </div>
+    </div>
+
+    <div class="hero-visual reveal">
+        <div class="visual-board">
+
+            <div class="board-top">
+                <span>GALHARDO / BUSINESS INTELLIGENCE</span>
+                <span class="board-status">GESTÃO</span>
+            </div>
+
+            <div class="board-main">
+                <div class="board-label">VISÃO EMPRESARIAL</div>
+                <div class="board-title">
+                    Informação que<br>
+                    orienta <strong>decisões.</strong>
+                </div>
+
+                <div class="graph-area">
+                    <svg viewBox="0 0 350 125" preserveAspectRatio="none">
+                        <path d="M0 102 C35 95 43 80 75 87 S120 68 147 76 S188 35 219 51 S270 20 292 29 S327 8 350 3"/>
+                        <circle cx="350" cy="3" r="4"/>
+                    </svg>
+                </div>
+
+                <div class="board-bottom">
+                    <div>
+                        <strong>CONTROLE</strong>
+                        <span>ORGANIZAÇÃO E PLANEJAMENTO</span>
+                    </div>
+                    <span class="board-index">G / 001</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="floating-stamp">
+            GESTÃO<br>COM<br>VISÃO
+        </div>
+    </div>
+</section>
+
+<div class="identity-strip">
+    <p>Contabilidade conectada à realidade das empresas.</p>
+    <span>CONTÁBIL / FISCAL / EMPRESARIAL</span>
+</div>
+
+<section class="introduction" id="sobre">
+    <div class="reveal">
+        <span class="section-number">01 / QUEM SOMOS</span>
+    </div>
+
+    <div class="intro-content reveal">
+        <h2>
+            A contabilidade precisa acompanhar
+            <span>o ritmo do negócio.</span>
+        </h2>
+
+        <p>
+            Cada empresa tem uma estrutura, uma operação e objetivos
+            próprios. Por isso, a gestão contábil precisa ir além
+            do cumprimento de prazos: deve oferecer organização,
+            acompanhamento e informações que façam sentido para
+            quem administra.
+        </p>
+
+        <p>
+            A Galhardo trabalha para aproximar a contabilidade das
+            decisões que acontecem no dia a dia empresarial.
+        </p>
+    </div>
+</section>
+
+<section class="services" id="servicos">
+
+    <div class="services-heading reveal">
+        <div>
+            <span class="section-number">02 / ESPECIALIDADES</span>
+            <h2>Frentes de<br>atuação.</h2>
+        </div>
+
+        <p>
+            Diferentes áreas da contabilidade trabalhando
+            em conjunto com a estrutura e as necessidades
+            da sua empresa.
+        </p>
+    </div>
+
+    <div class="service-list">
+
+        <div class="service-row reveal">
+            <span class="service-number">01</span>
+            <h3 class="service-name">Contabilidade empresarial</h3>
+            <span class="service-arrow">↗</span>
+        </div>
+
+        <div class="service-row reveal">
+            <span class="service-number">02</span>
+            <h3 class="service-name">Departamento fiscal</h3>
+            <span class="service-arrow">↗</span>
+        </div>
+
+        <div class="service-row reveal">
+            <span class="service-number">03</span>
+            <h3 class="service-name">Departamento pessoal</h3>
+            <span class="service-arrow">↗</span>
+        </div>
+
+        <div class="service-row reveal">
+            <span class="service-number">04</span>
+            <h3 class="service-name">Abertura e regularização de empresas</h3>
+            <span class="service-arrow">↗</span>
+        </div>
+
+        <div class="service-row reveal">
+            <span class="service-number">05</span>
+            <h3 class="service-name">Planejamento tributário</h3>
+            <span class="service-arrow">↗</span>
+        </div>
+
+        <div class="service-row reveal">
+            <span class="service-number">06</span>
+            <h3 class="service-name">Assessoria empresarial</h3>
+            <span class="service-arrow">↗</span>
+        </div>
+
+    </div>
+</section>
+
+<section class="approach" id="diferencial">
+
+    <div class="approach-grid">
+
+        <div class="reveal">
+            <span class="approach-label">03 / NOSSA ABORDAGEM</span>
+
+            <h2>
+                A empresa<br>
+                não pode<br>
+                <span>operar no escuro.</span>
+            </h2>
+
+            <p class="approach-description">
+                Informações organizadas permitem enxergar obrigações,
+                acompanhar resultados e identificar pontos que
+                merecem atenção na administração.
+            </p>
+        </div>
+
+        <div class="approach-items">
+
+            <div class="approach-item reveal">
+                <span class="item-index">A.</span>
+                <div>
+                    <h3>Organização contábil</h3>
+                    <p>Registros e informações estruturados para acompanhar a realidade da operação.</p>
+                </div>
+            </div>
+
+            <div class="approach-item reveal">
+                <span class="item-index">B.</span>
+                <div>
+                    <h3>Acompanhamento fiscal</h3>
+                    <p>Gestão das obrigações tributárias e atenção ao enquadramento da empresa.</p>
+                </div>
+            </div>
+
+            <div class="approach-item reveal">
+                <span class="item-index">C.</span>
+                <div>
+                    <h3>Gestão de pessoas</h3>
+                    <p>Rotinas trabalhistas e previdenciárias organizadas de acordo com a legislação.</p>
+                </div>
+            </div>
+
+            <div class="approach-item reveal">
+                <span class="item-index">D.</span>
+                <div>
+                    <h3>Visão empresarial</h3>
+                    <p>Informações contábeis que contribuem para decisões mais conscientes.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="business-section" id="empresas">
+
+    <div class="business-header reveal">
+        <div>
+            <span class="section-number">04 / PARA QUEM EMPREENDE</span>
+            <h2>
+                A gestão começa<br>
+                nos <span>detalhes.</span>
+            </h2>
+        </div>
+
+        <p>
+            A estrutura contábil deve fazer sentido para o porte,
+            a atividade e o momento de cada empresa.
+        </p>
+    </div>
+
+    <div class="business-visual reveal">
+
+        <div class="business-visual-main">
+            <small>GESTÃO EMPRESARIAL / GALHARDO</small>
+            <h3>
+                Mais clareza<br>
+                na administração.<br>
+                Mais critério<br>
+                nas decisões.
+            </h3>
+        </div>
+
+        <div class="business-visual-side">
+            <div class="side-symbol">G.</div>
+
+            <div>
+                <h3>Seu negócio tem uma estrutura própria.</h3>
+                <p>
+                    O acompanhamento contábil deve considerar
+                    a realidade financeira, fiscal e operacional
+                    de cada empresa.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contato">
+
+    <div class="reveal">
+        <span class="section-number">05 / CONTATO</span>
+
+        <h2>
+            Vamos falar<br>
+            sobre sua<br>
+            <span>empresa?</span>
+        </h2>
+
+        <p class="contact-description">
+            Apresente seu negócio e o que você procura em uma
+            contabilidade. A Galhardo poderá entender sua
+            necessidade e orientar o próximo passo.
+        </p>
+    </div>
+
+    <div class="contact-form reveal">
+        <h3>Inicie uma conversa.</h3>
+
+        <form id="leadForm">
+
+            <div class="field">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" placeholder="Seu nome" required>
+            </div>
+
+            <div class="field">
+                <label for="empresa">Empresa</label>
+                <input type="text" id="empresa" placeholder="Nome da empresa">
+            </div>
+
+            <div class="field">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" placeholder="seuemail@empresa.com" required>
+            </div>
+
+            <div class="field">
+                <label for="assunto">O que você procura?</label>
+                <select id="assunto" required>
+                    <option value="" disabled selected>Selecione uma opção</option>
+                    <option>Trocar de contabilidade</option>
+                    <option>Abrir uma empresa</option>
+                    <option>Assessoria contábil</option>
+                    <option>Planejamento tributário</option>
+                    <option>Departamento pessoal</option>
+                    <option>Outro assunto</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" placeholder="Conte brevemente o que sua empresa precisa."></textarea>
+            </div>
+
+            <button class="submit-button" type="submit">
+                PREPARAR SOLICITAÇÃO <span>↗</span>
+            </button>
+
+            <p class="form-note" id="formMessage">
+                Ao enviar, sua solicitação será preparada para encaminhamento pelo canal de contato configurado.
+            </p>
+
+        </form>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+
+    <div class="footer-main">
+
+        <a href="#inicio" class="brand">
+            <div class="brand-symbol">G.</div>
+            <div class="brand-name">GALHARDO<span> CONTABILIDADE</span></div>
+        </a>
+
+        <div class="footer-message">
+            Contabilidade com visão<br>
+            <span>empresarial.</span>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 CONTABILIDADE GALHARDO. TODOS OS DIREITOS RESERVADOS.</span>
+        <a href="#inicio">VOLTAR AO TOPO ↑</a>
+    </div>
+
+</footer>
+
+<script>
+
+// MENU MOBILE
+
+const menuButton = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav-links');
+
+menuButton.addEventListener('click', () => {
+    const opened = nav.classList.toggle('active');
+    menuButton.setAttribute('aria-expanded', opened);
+    menuButton.textContent = opened ? '×' : '☰';
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        nav.classList.remove('active');
+        menuButton.setAttribute('aria-expanded', 'false');
+        menuButton.textContent = '☰';
+    });
+});
+
+// ANIMAÇÕES DE ENTRADA
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll('.reveal').forEach(element => {
+    observer.observe(element);
+});
+
+// FORMULÁRIO
+// Configure o número de WhatsApp da empresa com DDI e DDD.
+// Exemplo de formato: 5511999999999
+
+const whatsappGalhardo = "";
+
+document.getElementById('leadForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    if (!this.reportValidity()) return;
+
+    if (!whatsappGalhardo) {
+        document.getElementById('formMessage').textContent =
+            'Para ativar o envio, configure o número de WhatsApp da Contabilidade Galhardo na variável whatsappGalhardo, no final do código.';
+        return;
+    }
+
+    const nome = document.getElementById('nome').value;
+    const empresa = document.getElementById('empresa').value;
+    const email = document.getElementById('email').value;
+    const assunto = document.getElementById('assunto').value;
+    const mensagem = document.getElementById('mensagem').value;
+
+    const texto =
+        `Olá! Gostaria de conversar com a Contabilidade Galhardo.%0A%0A` +
+        `Nome: ${encodeURIComponent(nome)}%0A` +
+        `Empresa: ${encodeURIComponent(empresa)}%0A` +
+        `E-mail: ${encodeURIComponent(email)}%0A` +
+        `Assunto: ${encodeURIComponent(assunto)}%0A` +
+        `Mensagem: ${encodeURIComponent(mensagem)}`;
+
+    window.open(
+        `https://wa.me/${whatsappGalhardo}?text=${texto}`,
+        '_blank'
+    );
+});
+
+</script>
+
+</body>
+</html>
